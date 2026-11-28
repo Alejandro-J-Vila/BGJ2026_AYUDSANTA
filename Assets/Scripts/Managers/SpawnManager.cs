@@ -1,0 +1,54 @@
+using UnityEngine;
+
+public class SpawnManager : MonoBehaviour
+{
+    public GameObject seagullRightSpawn;
+    public GameObject seagullLeftSpawn;
+    public GameObject seagullPrefab;
+    public GameObject trashPrefab;
+    private float topSeagullSpawnLimitY = 4f;
+    private float bottomSeagullSpawnLimitY = -1f;
+    private float seagullSpawnTimer = 0f; // Timer to track when to spawn the next seagull
+    private float seagullSpawnInterval = 5f; // Interval between seagull spawns
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        seagullSpawnTimer += Time.deltaTime; // Increment the timer by the time elapsed since the last frame
+        if (seagullSpawnTimer >= seagullSpawnInterval)
+        {
+            SpawnSeagull();
+            seagullSpawnTimer = 0f; // Reset the timer
+        }
+    }
+
+    private void SpawnSeagull()
+    {
+        // Randomly choose whether to spawn the seagull on the left or right side
+        bool spawnOnRight = Random.value > 0.5f;
+        // Generate a random Y position within the specified range
+        float randomY = Random.Range(bottomSeagullSpawnLimitY, topSeagullSpawnLimitY);
+        Vector3 spawnPosition;
+        Quaternion flightDirection;
+        // Determine the spawn position based on the chosen side
+        if (spawnOnRight)
+        {
+            spawnPosition = seagullRightSpawn.transform.position;
+            flightDirection = Quaternion.Euler(0, 180, 0); // Face left
+        }
+        else
+        {
+            spawnPosition = seagullLeftSpawn.transform.position;
+            flightDirection = Quaternion.identity; // Face right
+        }
+        spawnPosition.y = randomY; // Set the Y position to the random value
+        // Instantiate the seagull prefab at the calculated position with the appropriate rotation
+        Instantiate(seagullPrefab, spawnPosition, flightDirection);
+    }
+}
