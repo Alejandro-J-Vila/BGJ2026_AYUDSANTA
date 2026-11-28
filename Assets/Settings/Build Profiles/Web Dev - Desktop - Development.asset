@@ -25,6 +25,9 @@ MonoBehaviour:
   - m_enabled: 1
     m_path: Assets/Scenes/LevelScene.unity
     m_guid: b00f5d547f8b8c842a3b3277ac018892
+  - m_enabled: 1
+    m_path: Assets/Scenes/DefeatScene.unity
+    m_guid: fa51ec5fdfb72324cbd5dd7f62f72b96
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
@@ -177,7 +180,7 @@ MonoBehaviour:
     - line: '|   loadStoreDebugModeEnabled: 0'
     - line: '|   visionOSBundleVersion: 1.0'
     - line: '|   tvOSBundleVersion: 1.0'
-    - line: '|   bundleVersion: 0.0.1'
+    - line: '|   bundleVersion: 0.0.2'
     - line: '|   preloadedAssets: []'
     - line: '|   metroInputSource: 0'
     - line: '|   wsaTransparentSwapchain: 0'

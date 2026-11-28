@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     public InputActionReference inputAction;
-    private float speed = 6f;
+    private float speed = 10f;
     private Rigidbody2D rb;
     private SpriteRenderer spriteRenderer;
     private Vector2 inputDirection;

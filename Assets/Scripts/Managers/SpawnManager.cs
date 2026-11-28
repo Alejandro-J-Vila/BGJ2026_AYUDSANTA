@@ -4,8 +4,12 @@ public class SpawnManager : MonoBehaviour
 {
     public GameObject seagullRightSpawn;
     public GameObject seagullLeftSpawn;
-    public GameObject seagullPrefab;
-    public GameObject trashPrefab;
+    public GameObject[] seagullPrefabs;
+    public GameObject[] trashPrefabs;
+    public Transform[] droneLeftDropPoints;
+    public Transform[] droneRightDropPoints;
+    public Transform droneLeftExitPoint;
+    public Transform droneRightExitPoint;
     private float topSeagullSpawnLimitY = 4f;
     private float bottomSeagullSpawnLimitY = -1f;
     private float seagullSpawnTimer = 0f; // Timer to track when to spawn the next seagull
@@ -48,7 +52,9 @@ public class SpawnManager : MonoBehaviour
             flightDirection = Quaternion.identity; // Face right
         }
         spawnPosition.y = randomY; // Set the Y position to the random value
+        int randomIndex = Random.Range(0, seagullPrefabs.Length); // Randomly select a seagull prefab
         // Instantiate the seagull prefab at the calculated position with the appropriate rotation
-        Instantiate(seagullPrefab, spawnPosition, flightDirection);
+        SeagullBehaviour seagull = Instantiate(seagullPrefabs[randomIndex], spawnPosition, flightDirection).GetComponent<SeagullBehaviour>();
+        seagull.ConfigureReferences(trashPrefabs, droneLeftDropPoints, droneRightDropPoints, droneLeftExitPoint, droneRightExitPoint);
     }
 }
