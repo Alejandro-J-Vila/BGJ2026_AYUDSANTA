@@ -36,6 +36,5 @@ public class ChangeLanguage : MonoBehaviour
         languageTitle.GetComponent<UITextUpdate>().UpdateText();
         languageButtonES.GetComponent<ButtonTextUpdate>().UpdateText();
         languageButtonEN.GetComponent<ButtonTextUpdate>().UpdateText();
-        backButton.GetComponent<ButtonTextUpdate>().UpdateText();
     }
 }

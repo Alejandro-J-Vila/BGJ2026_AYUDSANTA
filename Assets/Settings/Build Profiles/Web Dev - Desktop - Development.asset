@@ -23,11 +23,32 @@ MonoBehaviour:
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 1
+    m_path: Assets/Scenes/MainMenuScene.unity
+    m_guid: 338806d2c5fdb024a88c7eeaf0cc6a47
+  - m_enabled: 1
+    m_path: Assets/Scenes/DifficultyScene.unity
+    m_guid: 5031b94838576ef47ad2a1c2e1ff2e59
+  - m_enabled: 1
+    m_path: Assets/Scenes/StoryScene.unity
+    m_guid: 0e87b47d44519ac4dae89cc059e030a4
+  - m_enabled: 1
     m_path: Assets/Scenes/LevelScene.unity
     m_guid: b00f5d547f8b8c842a3b3277ac018892
   - m_enabled: 1
+    m_path: Assets/Scenes/VictoryScene.unity
+    m_guid: bff55d72326bb204a82781a2bf2e2372
+  - m_enabled: 1
     m_path: Assets/Scenes/DefeatScene.unity
     m_guid: fa51ec5fdfb72324cbd5dd7f62f72b96
+  - m_enabled: 1
+    m_path: Assets/Scenes/SettingsScene.unity
+    m_guid: 99653ff4728edfb4ab95e7e889923d43
+  - m_enabled: 1
+    m_path: Assets/Scenes/HelpScene.unity
+    m_guid: 14d7df1a17fdfc542b828968ea9db3c5
+  - m_enabled: 1
+    m_path: Assets/Scenes/CreditsScene.unity
+    m_guid: 1151adf6ced065c4a8fe2c7853f763b9
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:
@@ -180,7 +201,7 @@ MonoBehaviour:
     - line: '|   loadStoreDebugModeEnabled: 0'
     - line: '|   visionOSBundleVersion: 1.0'
     - line: '|   tvOSBundleVersion: 1.0'
-    - line: '|   bundleVersion: 0.0.2'
+    - line: '|   bundleVersion: 0.0.3'
     - line: '|   preloadedAssets: []'
     - line: '|   metroInputSource: 0'
     - line: '|   wsaTransparentSwapchain: 0'
@@ -341,7 +362,9 @@ MonoBehaviour:
     - line: '|   openGLRequireES31: 0'
     - line: '|   openGLRequireES31AEP: 0'
     - line: '|   openGLRequireES32: 0'
-    - line: '|   m_TemplateCustomTags: {}'
+    - line: '|   m_TemplateCustomTags:'
+    - line: '|     PRIMARY_DATA_FILES: '
+    - line: '|     SECONDARY_DATA_FILES: '
     - line: '|   mobileMTRendering:'
     - line: '|     Android: 1'
     - line: '|     iPhone: 1'

@@ -58,6 +58,7 @@ public class SeagullBehaviour : MonoBehaviour
 
     private void DropTrash()
     {
+        SoundManager.sm.PlaySoundOneShot(SoundManager.SoundTrack.Drop_Trash); // Play the trash drop sound effect
         int randomIndex = Random.Range(0, trashPrefabs.Length);
         Instantiate(trashPrefabs[randomIndex], transform.position, Quaternion.identity);
     }
@@ -76,8 +77,8 @@ public class SeagullBehaviour : MonoBehaviour
     {
         speed = 3f;
         lifeTime = 7f;
-        startDelay = 0.5f;
-        dropRate = 0.5f;
+        startDelay = 0.8f;
+        dropRate = 0.8f;
         InvokeRepeating("DropTrash", startDelay, dropRate);
     }
 

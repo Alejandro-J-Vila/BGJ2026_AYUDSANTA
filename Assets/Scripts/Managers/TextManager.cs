@@ -30,12 +30,19 @@ public class TextManager : MonoBehaviour
     {
         game_name_title,
         help_scene_title,
-        help_text,
+        how_to_play,
         settings_scene_title,
         sound_toggle_text,
         music_toggle_text,
         language_title,
-        difficulty_scene_title
+        difficulty_scene_title,
+        defeat_text,
+        victory_text,
+        how_to_play_text,
+        controls,
+        controls_text,
+        defeat_msj,
+        victory_msj
     }
     // Enum to represent the different titles that appear in the credits
     public enum CreditsText : byte
@@ -78,9 +85,8 @@ public class TextManager : MonoBehaviour
         }
         // Initialize all the text lists in english
         storyTextEN = new string[] {
-            "Story1...",
-            "Story2...",
-            "Story3..."
+            "Debbie is a cute little crab who loves visiting her favorite beach, but a flock of seagulls is always bothering her, leaving trash all over the beach.",
+            "Help her keep the beach clean so she can enjoy it with her friends."
         };
         buttonsTextEN = new string[] {
             "PLAY",
@@ -97,17 +103,24 @@ public class TextManager : MonoBehaviour
             "HARD"
         };
         uiTextEN = new string[] {
-            "GAME NAME",
+            "DEBBIE'S BEACH",
             "HELP",
-            "HOW TO PLAY\n...\n\nCONTROLS\n...",
+            "HOW TO PLAY",
             "SETTINGS",
             "SOUND",
             "MUSIC",
             "LANGUAGE",
-            "DIFFICULTY"
+            "DIFFICULTY",
+            "YOU LOST!",
+            "YOU WON!",
+            "Try to catch the trash seagulls drop before it hits the ground.\nMaintain the beach clean until the timer runs out to win.",
+            "CONTROLS",
+            "W A , <- -> to move",
+            "The beach is full of trash, try again.",
+            "The beach is clean, you can enjoy it with your friends."
         };
         creditsTextEN = new string[] {
-            "TEAM NAME",
+            "TEAM SANTA'S HELPER",
             "SCRIPT / NARRATIVE",
             "GRAPHIC DESIGN",
             "ART 2D",
@@ -120,9 +133,8 @@ public class TextManager : MonoBehaviour
         };
         // Initialize all the text lists in spanish
         storyTextES = new string[] {
-            "Historia1...",
-            "Historia2...",
-            "Historia3..."
+            "Debbie es una linda cangrejo que frecuenta su playa favorita, pero una bandada de gaviotas siempre la molesta, llenando la playa de basura.",
+            "Ayudala a mantener la playa limpia, para poder disfrutarla con sus amigos."
         };
         buttonsTextES = new string[] {
             "JUGAR",
@@ -139,17 +151,24 @@ public class TextManager : MonoBehaviour
             "DIFÍCIL"
         };
         uiTextES = new string[] {
-            "NOMBRE DEL JUEGO",
+            "DEBBIE'S BEACH",
             "AYUDA",
-            "CÓMO JUGAR\n...\n\nCONTROLES\n...",
+            "CÓMO JUGAR",
             "OPCIONES",
             "SONIDO",
             "MÚSICA",
             "IDIOMA",
-            "DIFICULTAD"
+            "DIFICULTAD",
+            "PERDISTE!",
+            "GANASTE!",
+            "Intentá atrapar la basura que tiran las gaviotas antes de que toque el suelo.\nMantené la playa limpia hasta que se agote el tiempo para ganar.",
+            "CONTROLES",
+            "W A , <- -> para moverse",
+            "La playa se llenó de basura, intentá de nuevo.",
+            "La playa está limpia, podés disfrutarla con tus amigos."
         };
         creditsTextES = new string[] {
-            "NOMBRE DEL EQUIPO",
+            "EQUIPO AYUDANTE DE SANTA",
             "GUIÓN / NARRATIVA",
             "DISEÑO GRÁFICO",
             "ARTE 2D",

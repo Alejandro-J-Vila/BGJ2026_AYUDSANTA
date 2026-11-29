@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class SoundManager : MonoBehaviour
 {
     // Enum for the different sound effects in the game
-    public enum SoundTrack : byte { Button_Hover, Button_Click }
+    public enum SoundTrack : byte { Button_Hover, Button_Click , Catch_Trash, Drop_Trash, Miss_Trash, Seagull}
     // Enum for the different music tracks in the game
     public enum MusicTrack : byte { Main_Menu, Level_One }
     public static SoundManager sm; // Static reference of the sound manager

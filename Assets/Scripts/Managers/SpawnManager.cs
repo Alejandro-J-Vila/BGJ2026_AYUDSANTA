@@ -13,12 +13,26 @@ public class SpawnManager : MonoBehaviour
     private float topSeagullSpawnLimitY = 4f;
     private float bottomSeagullSpawnLimitY = -1f;
     private float seagullSpawnTimer = 0f; // Timer to track when to spawn the next seagull
-    private float seagullSpawnInterval = 5f; // Interval between seagull spawns
+    private float seagullSpawnInterval; // Interval between seagull spawns
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-
+        switch(DataManager.difficulty)
+        {
+            case DataManager.Difficulty.Easy:
+                seagullSpawnInterval = 6f;
+                seagullSpawnTimer = 4f;
+                break;
+            case DataManager.Difficulty.Normal:
+                seagullSpawnInterval = 5f;
+                seagullSpawnTimer = 3f;
+                break;
+            case DataManager.Difficulty.Hard:
+                seagullSpawnInterval = 4f;
+                seagullSpawnTimer = 2f;
+                break;
+        }
     }
 
     // Update is called once per frame
@@ -27,6 +41,7 @@ public class SpawnManager : MonoBehaviour
         seagullSpawnTimer += Time.deltaTime; // Increment the timer by the time elapsed since the last frame
         if (seagullSpawnTimer >= seagullSpawnInterval)
         {
+            SoundManager.sm.PlaySoundOneShot(SoundManager.SoundTrack.Seagull); // Play the seagull sound effect
             SpawnSeagull();
             seagullSpawnTimer = 0f; // Reset the timer
         }

@@ -4,32 +4,46 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    public TMP_Text trashLevelText;
+    public GameObject[] trashPiles;
+    public TMP_Text timeLeftText;
+    private int trashPileIndex = 0;
     private int trashLevel = 0;
-    private int maxTrashLevel = 10;
+    private int maxTrashLevel = 100;
+    private float time;
+    private float timeLimit = 60;
     private bool gamePaused = false;
 
     void Start()
     {
-        trashLevelText.SetText(trashLevel + " %");
+        timeLeftText.SetText(timeLimit + "");
+        time = timeLimit;
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+        time -= Time.deltaTime;
+        int timeInt = Mathf.CeilToInt(time);
+        timeLeftText.SetText(timeInt + "");
+        if(timeInt == 0 && trashLevel < maxTrashLevel)
+        {
+            SceneManager.LoadScene("VictoryScene");
+        }
     }
 
     public void UpdateTrashLevel()
     {
-        trashLevelText.SetText(trashLevel * 10 + " %");
+        if (trashLevel > 0 && trashLevel % 20 == 0)
+        {
+            trashPiles[trashPileIndex].SetActive(true);
+            trashPileIndex++;
+        }
     }
 
     public void IncreaseTrashLevel()
     {
         if(trashLevel < maxTrashLevel)
         {
-            trashLevel++;
+            trashLevel += 5;
             UpdateTrashLevel();
         }
         if(trashLevel == maxTrashLevel)

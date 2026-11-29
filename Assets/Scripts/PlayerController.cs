@@ -6,13 +6,11 @@ public class PlayerController : MonoBehaviour
     public InputActionReference inputAction;
     private float speed = 10f;
     private Rigidbody2D rb;
-    private SpriteRenderer spriteRenderer;
     private Vector2 inputDirection;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     private void OnEnable()
@@ -31,11 +29,11 @@ public class PlayerController : MonoBehaviour
 
         if (inputDirection.x > 0.01f)
         {
-            spriteRenderer.flipX = false;
+            transform.rotation = Quaternion.Euler(0f, 180f, 0f);
         }
         else if (inputDirection.x < -0.01f)
         {
-            spriteRenderer.flipX = true;
+            transform.rotation = Quaternion.identity;
         }
     }
 
@@ -44,11 +42,11 @@ public class PlayerController : MonoBehaviour
         rb.linearVelocity = new Vector2(inputDirection.x * speed, rb.linearVelocity.y);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (other.CompareTag("Trash"))
+        if (collision.gameObject.CompareTag("Trash"))
         {
-            Destroy(other.gameObject);
+            Destroy(collision.gameObject);
         }
     }
 }

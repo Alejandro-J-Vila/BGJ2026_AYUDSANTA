@@ -5,6 +5,15 @@ TagManager:
   serializedVersion: 3
   tags:
   - Trash
+  - SoundPlayerLoop
+  - MusicPlayerLoop
+  - MusicPlayer
+  - SoundPlayer
+  - MusicToggle
+  - SoundToggle
+  - ToggleEN
+  - ToggleES
+  - Ground
   layers:
   - Default
   - TransparentFX
@@ -12,9 +21,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Ground
+  - OnlyGround
+  - Player
   - 
   - 
   - 
