@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 36529dd555a4317449164e76982287ca
+guid: 68e4da37730f6594c944963d0c5ca35a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5010527459839735700
-    second: button_normal_ph_0
+      213: 597282440648910745
+    second: beach_background_5_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -56,7 +56,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -75,7 +77,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -113,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: button_normal_ph_0
+      name: beach_background_5_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 300
-        height: 50
+        width: 8000
+        height: 4500
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c6889ea72d7077ab0800000000000000
-      internalID: -5010527459839735700
+      spriteID: 997e4791739f94800800000000000000
+      internalID: 597282440648910745
       vertices: []
       indices: 
       edges: []
@@ -138,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      button_normal_ph_0: -5010527459839735700
+      beach_background_5_0: 597282440648910745
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -116,7 +116,7 @@ public class TextManager : MonoBehaviour
             "Try to catch the trash seagulls drop before it hits the ground.\nMaintain the beach clean until the timer runs out to win.",
             "CONTROLS",
             "W A , <- -> to move",
-            "The beach is full of trash, try again.",
+            "The beach was polluted with trash and your friends left.",
             "The beach is clean, you can enjoy it with your friends."
         };
         creditsTextEN = new string[] {
@@ -164,7 +164,7 @@ public class TextManager : MonoBehaviour
             "Intentá atrapar la basura que tiran las gaviotas antes de que toque el suelo.\nMantené la playa limpia hasta que se agote el tiempo para ganar.",
             "CONTROLES",
             "W A , <- -> para moverse",
-            "La playa se llenó de basura, intentá de nuevo.",
+            "La playa fue contaminada con basura y tus amigos se fueron.",
             "La playa está limpia, podés disfrutarla con tus amigos."
         };
         creditsTextES = new string[] {

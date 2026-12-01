@@ -10,9 +10,9 @@ public class SpawnManager : MonoBehaviour
     public Transform[] droneRightDropPoints;
     public Transform droneLeftExitPoint;
     public Transform droneRightExitPoint;
-    private float topSeagullSpawnLimitY = 4f;
-    private float bottomSeagullSpawnLimitY = -1f;
-    private float seagullSpawnTimer = 0f; // Timer to track when to spawn the next seagull
+    private float topSeagullSpawnLimitY = 4;
+    private float bottomSeagullSpawnLimitY = 0;
+    private float seagullSpawnTimer = 0; // Timer to track when to spawn the next seagull
     private float seagullSpawnInterval; // Interval between seagull spawns
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
