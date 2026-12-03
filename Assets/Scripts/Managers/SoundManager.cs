@@ -70,7 +70,7 @@ public class SoundManager : MonoBehaviour
             // Play the level music
             PlayMusicLoop(MusicTrack.Level_One);
             // Set the sound and music toggles from the pause panel
-            //SetToggles();
+            SetToggles();
         }
         // If the scene loaded is the story scene
         if (scene.name == "StoryScene")
@@ -78,23 +78,21 @@ public class SoundManager : MonoBehaviour
             // Set the in menus flag to false because we are leaving the menus, and this is the only scene that leaves the menus
             inMenus = false;
         }
-        // If the scene loaded is the level
+        // If the scene loaded is the victory scene
         if (scene.name == "VictoryScene")
         {
+            // Stop the music loop
             musicLoopAudioSource.Stop();
             // Play the level music
             PlayMusicOneShot(MusicTrack.Victory);
-            // Set the sound and music toggles from the pause panel
-            //SetToggles();
         }
-        // If the scene loaded is the level
+        // If the scene loaded is the defeat scene
         if (scene.name == "DefeatScene")
         {
+            // Stop the music loop
             musicLoopAudioSource.Stop();
-            // Play the level music
+            // Play the defeat music
             PlayMusicOneShot(MusicTrack.Defeat);
-            // Set the sound and music toggles from the pause panel
-            //SetToggles();
         }
     }
 

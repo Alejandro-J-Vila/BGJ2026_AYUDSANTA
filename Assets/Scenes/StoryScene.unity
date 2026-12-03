@@ -479,7 +479,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 1
+  m_PresetInfoIsWorld: 0
 --- !u!223 &971083342
 Canvas:
   m_ObjectHideFlags: 0
@@ -1093,10 +1093,10 @@ MonoBehaviour:
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
-    m_HighlightedSprite: {fileID: 21300000, guid: 248bf2a82385e6d43a98634f425af154, type: 3}
-    m_PressedSprite: {fileID: 21300000, guid: 8312601f35789f0428451b41ea96dfa6, type: 3}
-    m_SelectedSprite: {fileID: 21300000, guid: 248bf2a82385e6d43a98634f425af154, type: 3}
-    m_DisabledSprite: {fileID: 21300000, guid: 1c042bcb3a5bd534681c4e2ad3992f5c, type: 3}
+    m_HighlightedSprite: {fileID: 21300000, guid: bbba84daf9d7b094f8d3a811d0525ba7, type: 3}
+    m_PressedSprite: {fileID: 21300000, guid: 432d3666b94072e4d98c58f7bb4d7ede, type: 3}
+    m_SelectedSprite: {fileID: 21300000, guid: bbba84daf9d7b094f8d3a811d0525ba7, type: 3}
+    m_DisabledSprite: {fileID: 21300000, guid: 2ca47768d5680284692b6489ec40662f, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -1152,7 +1152,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c698a045a50a02f46b09a5fdbacdbbc6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5f4533b87c2ef8043ace42e72d8198f9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1361,7 +1361,6 @@ GameObject:
   - component: {fileID: 1973166233}
   - component: {fileID: 1973166235}
   - component: {fileID: 1973166234}
-  - component: {fileID: 1973166236}
   m_Layer: 5
   m_Name: Background
   m_TagString: Untagged
@@ -1426,28 +1425,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1973166232}
   m_CullTransparentMesh: 1
---- !u!95 &1973166236
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1973166232}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 507983e7ef9951942803bac756373f92, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

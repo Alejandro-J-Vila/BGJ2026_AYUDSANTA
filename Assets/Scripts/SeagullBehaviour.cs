@@ -3,24 +3,29 @@ using UnityEngine;
 
 public class SeagullBehaviour : MonoBehaviour
 {
+    // Enum to represent the different types of seagulls
     public enum SeagullType : byte { Common, Bomber, Drone }
-    public SeagullType seagullType;
-    private GameObject[] trashPrefabs;
-    private Transform[] droneLeftDropPoints;
-    private Transform[] droneRightDropPoints;
-    private Transform droneLeftExitPoint;
-    private Transform droneRightExitPoint;
-    private float speed;
-    private float lifeTime;
-    private float minDropTime;
-    private float maxDropTime;
-    private float startDelay;
-    private float dropRate;
-    private float dropInterval;
+    public SeagullType seagullType; // The type of seagull this instance represents
+    private GameObject[] trashPrefabs; // Array of trash prefabs that the seagull can drop
+    private Transform[] droneLeftDropPoints; // Array of drop points for the drone seagull on the left side
+    private Transform[] droneRightDropPoints; // Array of drop points for the drone seagull on the right side
+    private Transform droneLeftExitPoint; // The exit point for the drone seagull on the left side
+    private Transform droneRightExitPoint; // The exit point for the drone seagull on the right side
+    private float speed; // The speed at which the seagull moves
+    private float lifeTime; // The lifetime of the seagull before it is destroyed
+    private float minDropTime; // The minimum time before the seagull drops trash
+    private float maxDropTime; // The maximum time before the seagull drops trash
+    private float startDelay; // The delay before the seagull starts dropping trash
+    private float dropRate; // The rate at which the seagull drops trash
+    private float dropInterval; // The interval between trash drops for the drone seagull
+    private GameManager gm; // Reference to the GameManager instance
 
     private void Start()
     {
-        if(seagullType == SeagullType.Common)
+        // Get the GameManager component from the GameManager object in the scene
+        gm = GameObject.Find("GameManager").GetComponent<GameManager>();
+        // Configure the behavior of the seagull based on its type
+        if (seagullType == SeagullType.Common)
         {
             CommonSeagullBehavior();
             Destroy(gameObject, lifeTime);
@@ -38,7 +43,13 @@ public class SeagullBehaviour : MonoBehaviour
 
     private void Update()
     {
-        if(seagullType != SeagullType.Drone)
+        // If the game is paused, do not update the seagull's behavior
+        if (gm.IsGamePaused())
+        {
+            return;
+        }
+        // Move the seagull to the right if it is not a drone type
+        if (seagullType != SeagullType.Drone)
         {
             transform.Translate(Vector2.right * speed * Time.deltaTime);
         }
@@ -46,6 +57,7 @@ public class SeagullBehaviour : MonoBehaviour
 
     public void ConfigureReferences(GameObject[] trashPrefabs, Transform[] leftDrops, Transform[] rightDrops, Transform leftExit, Transform rightExit)
     {
+        // Configure the references for the seagull based on its type
         if (seagullType == SeagullType.Drone)
         {
             this.droneLeftDropPoints = leftDrops;
@@ -58,13 +70,15 @@ public class SeagullBehaviour : MonoBehaviour
 
     private void DropTrash()
     {
-        SoundManager.sm.PlaySoundOneShot(SoundManager.SoundTrack.Drop_Trash); // Play the trash drop sound effect
+        // Play the trash drop sound effect and instantiate a random trash prefab at the seagull's position
+        SoundManager.sm.PlaySoundOneShot(SoundManager.SoundTrack.Drop_Trash);
         int randomIndex = Random.Range(0, trashPrefabs.Length);
         Instantiate(trashPrefabs[randomIndex], transform.position, Quaternion.identity);
     }
 
     private void CommonSeagullBehavior()
     {
+        // Configure the behavior of the common seagull type
         speed = 8f;
         lifeTime = 5f;
         minDropTime = 0.3f;
@@ -75,6 +89,7 @@ public class SeagullBehaviour : MonoBehaviour
 
     private void BomberSeagullBehavior()
     {
+        // Configure the behavior of the bomber seagull type
         speed = 3f;
         lifeTime = 7f;
         startDelay = 0.8f;
@@ -84,6 +99,7 @@ public class SeagullBehaviour : MonoBehaviour
 
     private void DroneSeagullBehavior()
     {
+        // Configure the behavior of the drone seagull type
         speed = 16f;
         dropInterval = 1f;
         StartCoroutine(SeekAndDeployTrash());
@@ -91,7 +107,7 @@ public class SeagullBehaviour : MonoBehaviour
 
     private IEnumerator SeekAndDeployTrash()
     {
-        // Determine the side the drone spawned on
+        // Determine the side the drone seagull spawned on
         bool spawnedRight = Mathf.Approximately(Mathf.Sign(transform.position.x), 1f);
         // Determine the opposite side drop points
         Transform[] oppositeSideDrops;

@@ -626,7 +626,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TogglesHover
   audioToggleHover: {fileID: 21300000, guid: 32ad3876ad89abc40b89611fb89126cb, type: 3}
-  languageToggleHover: {fileID: 21300000, guid: 248bf2a82385e6d43a98634f425af154, type: 3}
+  languageToggleHover: {fileID: 21300000, guid: bbba84daf9d7b094f8d3a811d0525ba7, type: 3}
 --- !u!1 &265552071
 GameObject:
   m_ObjectHideFlags: 0
@@ -1554,7 +1554,6 @@ MonoBehaviour:
   languageTitle: {fileID: 319478145}
   languageButtonES: {fileID: 1563327819}
   languageButtonEN: {fileID: 136179353}
-  backButton: {fileID: 0}
 --- !u!1 &1383948512
 GameObject:
   m_ObjectHideFlags: 0
@@ -1772,7 +1771,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TogglesHover
   audioToggleHover: {fileID: 21300000, guid: 32ad3876ad89abc40b89611fb89126cb, type: 3}
-  languageToggleHover: {fileID: 21300000, guid: 248bf2a82385e6d43a98634f425af154, type: 3}
+  languageToggleHover: {fileID: 21300000, guid: bbba84daf9d7b094f8d3a811d0525ba7, type: 3}
 --- !u!1 &1445419790
 GameObject:
   m_ObjectHideFlags: 0
@@ -2418,7 +2417,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -157}
+  m_AnchoredPosition: {x: 0, y: -164}
   m_SizeDelta: {x: 300, y: 80}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1887839407
@@ -2509,7 +2508,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1c042bcb3a5bd534681c4e2ad3992f5c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5f4533b87c2ef8043ace42e72d8198f9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2597,7 +2596,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TogglesHover
   audioToggleHover: {fileID: 21300000, guid: 32ad3876ad89abc40b89611fb89126cb, type: 3}
-  languageToggleHover: {fileID: 21300000, guid: 248bf2a82385e6d43a98634f425af154, type: 3}
+  languageToggleHover: {fileID: 21300000, guid: bbba84daf9d7b094f8d3a811d0525ba7, type: 3}
 --- !u!1 &1954867246
 GameObject:
   m_ObjectHideFlags: 0
@@ -2727,7 +2726,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1c042bcb3a5bd534681c4e2ad3992f5c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 5f4533b87c2ef8043ace42e72d8198f9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2815,7 +2814,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TogglesHover
   audioToggleHover: {fileID: 21300000, guid: 32ad3876ad89abc40b89611fb89126cb, type: 3}
-  languageToggleHover: {fileID: 21300000, guid: 248bf2a82385e6d43a98634f425af154, type: 3}
+  languageToggleHover: {fileID: 21300000, guid: bbba84daf9d7b094f8d3a811d0525ba7, type: 3}
 --- !u!1 &1996541879
 GameObject:
   m_ObjectHideFlags: 0

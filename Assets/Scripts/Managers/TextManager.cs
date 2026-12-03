@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -23,7 +22,10 @@ public class TextManager : MonoBehaviour
         skip,
         dif_easy,
         dif_normal,
-        dif_hard
+        dif_hard,
+        endless,
+        main_menu,
+        reset
     }
     // Enum to represent the different ui texts available in the game
     public enum UIText : byte
@@ -42,7 +44,23 @@ public class TextManager : MonoBehaviour
         controls,
         controls_text,
         defeat_msj,
-        victory_msj
+        victory_msj,
+        score_title,
+        time_title,
+        game_mode_title,
+        endless_mode,
+        game_difficulty_title,
+        easy_difficulty,
+        normal_difficulty,
+        hard_difficulty,
+        trash_level_title,
+        easy_difficulty_description,
+        normal_difficulty_description,
+        hard_difficulty_description,
+        endless_mode_description,
+        congrats_message_score,
+        congrats_message_difficulty,
+        pause_title
     }
     // Enum to represent the different titles that appear in the credits
     public enum CreditsText : byte
@@ -100,7 +118,10 @@ public class TextManager : MonoBehaviour
             "SKIP",
             "EASY",
             "NORMAL",
-            "HARD"
+            "HARD",
+            "ENDLESS",
+            "MAIN MENU",
+            "RESTART"
         };
         uiTextEN = new string[] {
             "DEBBIE'S BEACH",
@@ -115,9 +136,25 @@ public class TextManager : MonoBehaviour
             "YOU WON!",
             "Try to catch the trash seagulls drop before it hits the ground.\nMaintain the beach clean until the timer runs out to win.",
             "CONTROLS",
-            "W A , <- -> to move",
+            "W A , <- -> : Movement\nP : Pause",
             "The beach was polluted with trash and your friends left.",
-            "The beach is clean, you can enjoy it with your friends."
+            "The beach is clean, you can enjoy it with your friends.",
+            "SCORE",
+            "TIME",
+            "GAME MODE",
+            "Endless",
+            "DIFFICULTY",
+            "Easy",
+            "Normal",
+            "Hard",
+            "POLLUTION",
+            "EASY DIFFICULTY\nSeagulls spawn less frequently.",
+            "NORMAL DIFFICULTY\nSeagulls spawn at a moderate rate.",
+            "HARD DIFFICULTY\nSeagulls spawn more frequently.",
+            "ENDLESS MODE\nThe game continues indefinitely, and progressively gets harder.\nTry to survive as long as you can!",
+            "CONGRATULATIONS! PERFECT SCORE!",
+            "CONGRATULATIONS! YOU REACHED THE HARDEST DIFFICULTY!",
+            "GAME PAUSED"
         };
         creditsTextEN = new string[] {
             "TEAM SANTA'S HELPER",
@@ -148,7 +185,10 @@ public class TextManager : MonoBehaviour
             "SALTAR",
             "FÁCIL",
             "NORMAL",
-            "DIFÍCIL"
+            "DIFÍCIL",
+            "INFINITO",
+            "MENÚ PRINCIPAL",
+            "REINICIAR"
         };
         uiTextES = new string[] {
             "DEBBIE'S BEACH",
@@ -163,9 +203,25 @@ public class TextManager : MonoBehaviour
             "GANASTE!",
             "Intentá atrapar la basura que tiran las gaviotas antes de que toque el suelo.\nMantené la playa limpia hasta que se agote el tiempo para ganar.",
             "CONTROLES",
-            "W A , <- -> para moverse",
+            "W A , <- -> : Movimiento\nP : Pausa",
             "La playa fue contaminada con basura y tus amigos se fueron.",
-            "La playa está limpia, podés disfrutarla con tus amigos."
+            "La playa está limpia, podés disfrutarla con tus amigos.",
+            "PUNTUACIÓN",
+            "TIEMPO",
+            "MODO DE JUEGO",
+            "Infinito",
+            "DIFICULTAD",
+            "Fácil",
+            "Normal",
+            "Difícil",
+            "CONTAMINACIÓN",
+            "DIFICULTAD FÁCIL\n\nLas gaviotas aparecen con menor frecuencia.",
+            "DIFICULTAD NORMAL\n\nLas gaviotas aparecen a un ritmo moderado.",
+            "DIFICULTAD DIFÍCIL\n\nLas gaviotas aparecen con mayor frecuencia.",
+            "MODO INFINITO\n\nEl juego continúa indefinidamente, y se vuelve progresivamente más difícil.\nIntenta sobrevivir el mayor tiempo posible!",
+            "FELICITACIONES! PUNTAJE PERFECTO!",
+            "FELICITACIONES! ALCANZASTE LA DIFICULTAD MÁXIMA!",
+            "JUEGO PAUSADO"
         };
         creditsTextES = new string[] {
             "EQUIPO AYUDANTE DE SANTA",

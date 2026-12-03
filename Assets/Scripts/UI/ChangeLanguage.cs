@@ -9,7 +9,6 @@ public class ChangeLanguage : MonoBehaviour
     public TMP_Text languageTitle; // Reference to the language title text
     public TMP_Text languageButtonES; // Reference to the spanish button text
     public TMP_Text languageButtonEN; // Reference to the english button text
-    public TMP_Text backButton; // Reference to the back button text
 
     public void SetLanguageES()
     {

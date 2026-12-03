@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1c042bcb3a5bd534681c4e2ad3992f5c
+guid: 2ca47768d5680284692b6489ec40662f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5836713271973203417
-    second: button_disabled_0
+      213: -6013211168470252372
+    second: long_button_disabled_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: button_disabled_0
+      name: long_button_disabled_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1048
-        height: 478
+        width: 1725
+        height: 477
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 722ba301434dffea0800000000000000
-      internalID: -5836713271973203417
+      spriteID: ca44be73d48cc8ca0800000000000000
+      internalID: -6013211168470252372
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      button_disabled_0: -5836713271973203417
+      long_button_disabled_0: -6013211168470252372
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
